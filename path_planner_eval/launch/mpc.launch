@@ -1,0 +1,5 @@
+<launch>
+  <node name="cordinate_publisher" pkg="path_planner_eval" type="cordinate_publisher.py" output="screen" />
+    <!-- Run map server -->
+  <node pkg="map_server" type="map_server" name="map_server" args="$(find path_planner_eval)/map/indoor.yaml"/>
+</launch>

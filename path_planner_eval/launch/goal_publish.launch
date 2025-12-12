@@ -1,0 +1,4 @@
+<launch>
+    <node name="cordinate_publisher" pkg="path_planner_eval" type="cordinate_publisher.py" output="screen" />
+    <node name="goal_publisher" pkg="path_planner_eval" type="goal_publisher.py" output="screen" />
+</launch>
